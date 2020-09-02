@@ -12,7 +12,7 @@ const sum = numbers.reduce((accumulator, number) => accumulator + number);
 numbers = [1, 2, 3, 4, 5]
 sum = numbers.inject { |accumulator, number|, accumulator + number }
 
-# in Ruby, #inject and #reduce are synonymous, and has a shorthand syntax
+# trivia: #inject and #reduce are synonymous, and has a shorthand syntax
 reduced = numbers.reduce(:+)
 ```
 
