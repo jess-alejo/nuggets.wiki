@@ -12,7 +12,7 @@ const filtered = numbers.filter((number) => number % 2 == 0);
 numbers = [1, 2, 3, 4, 5]
 filtered = numbers.select { |number| number % 2 == 0 }
 
-# in Ruby, #select and find_all are synonymous, but #select is shorter :D
+# trivia: #select and find_all are synonymous
 found = numbers.find_all { |number| number % 2 == 0 }
 ```
 
