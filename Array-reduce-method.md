@@ -1,7 +1,5 @@
 Implement the reduce method in languages I am familiar with.
 
-## Array reduce method
-
 ```
 // C#
 // using System.Linq;
