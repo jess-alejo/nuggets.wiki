@@ -10,9 +10,10 @@ const filtered = numbers.filter((number) => number % 2 == 0);
 ```ruby
 # Ruby
 numbers = [1, 2, 3, 4, 5]
-filtered = numbers.select { |number| number % 2 == 0 }
+filtered = numbers.filter { |number| number % 2 == 0 }
 
-# trivia: #select and find_all are synonymous
+# trivia: #filter has siblings
+selected = numbers.select { |number| number % 2 == 0 }
 found = numbers.find_all { |number| number % 2 == 0 }
 ```
 
