@@ -21,5 +21,5 @@ found = numbers.find_all { |number| number % 2 == 0 }
 // C#
 // using System.Linq;
 int[] numbers = { 1, 2, 3, 4, 5 };
-var filtered = numbers.Where( number => number % 2 == 0 );
+var filtered = numbers.Where(number => number % 2 == 0);
 ```
