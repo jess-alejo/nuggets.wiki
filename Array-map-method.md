@@ -19,6 +19,6 @@ collected = numbers.collect { |number| number * 2 }
 // C#
 // using System.Linq;
 int[] numbers = { 1, 2, 3, 4, 5 };
-var mapped = numbers.Select( number => number * 2 ).ToArray();
+var mapped = numbers.Select(number => number * 2).ToArray();
 ```
 
