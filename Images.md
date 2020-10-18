@@ -1,1 +1,2 @@
-* [source.unsplash.com](https://source.unsplash.com/)
+* [Unsplash Source](https://source.unsplash.com/) - A simple API for embedding free high-resolution photos from Unsplash.
+* [Pexels](https://www.pexels.com/) - Free stock photos you can use everywhere. ✓ Free for commercial use ✓ No attribution required
