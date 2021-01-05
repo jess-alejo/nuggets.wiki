@@ -4,7 +4,7 @@ Given an array with values from 1 to 5, find numbers divisible by 2.
 ```javascript
 // JavaScript
 const numbers = [1, 2, 3, 4, 5];
-const filtered = numbers.filter((number) => number % 2 == 0);
+const filtered = numbers.filter(number => number % 2 === 0);
 ```
 
 ```ruby
