@@ -33,3 +33,20 @@
 #### valiant /VAL-yent/
 - having or showing courage
 
+---
+#### calculate /CAL-cue-late/
+- to determine mathematically
+#### disciple /dih-SIGH-pull/
+- follower of a teacher or leader
+#### garrulous /GARE-uh-luss/
+- excessively talkative about trivial matters
+#### imumutable /ih-MUTE-uh-bull/
+- not subject or susceptible to change
+#### inchoate /in-CO-it/
+- only partly in existence
+#### intrepid /in-TREP-id/
+- fearless and adventurous
+#### maelstrom /MALE-strum/
+- powerful circular current or violent turmoil
+#### piquant /PEEK-ant/
+- spicy and pleasing to the palate
