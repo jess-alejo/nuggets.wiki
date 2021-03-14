@@ -50,3 +50,17 @@
 - powerful circular current or violent turmoil
 #### piquant /PEEK-ant/
 - spicy and pleasing to the palate
+
+---
+#### fasten /FASS-en/
+- to close securely
+#### malice /MAL-iss/
+- desire to do evil
+#### monotonous /muh-NOT-uhn-us/
+- tedious or unvarying in tone
+#### pamphlet /PAM-flet/
+- small booklet of information
+#### placid /PLASS-ihd/
+- calm and even-tempered
+#### redolent /RED-ul-lent/
+- strongly reminiscent or sweet-smelling
