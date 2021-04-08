@@ -64,3 +64,31 @@
 - calm and even-tempered
 #### redolent /RED-ul-lent/
 - strongly reminiscent or sweet-smelling
+
+---
+#### sommelier /suh-MAHL-ee-yay/
+- a wine steward
+
+#### charisma /kuh-RIZZ-muh/
+- compelling charm or attractiveness
+
+#### grimy /GRY-me/
+- dirty or soiled
+
+#### panacea /pan-uh-SEE-uh/
+- remedy for all diseases or difficulties
+
+#### pernicious /per-NISH-us/
+- highly destructible or injurious
+
+#### stymie /STY-me/
+- to prevent or obstruct the progress of something
+
+#### villainous /VILL-in-us/
+- relating to wicked or criminal behavior
+
+#### visceral /VISS-er-uhl/
+- coming from emotion rather than reason
+
+#### zealous /ZELL-ess/
+- having or showing energy and enthusiasm
