@@ -92,3 +92,28 @@
 
 #### zealous /ZELL-ess/
 - having or showing energy and enthusiasm
+
+---
+#### beck and call /BECK and CALL/
+- at someone's service
+
+#### bewilder /beh-WILL-der/
+- to confuse or perplex
+
+#### copious /CO-pee-us/
+- large in number or quantity
+
+#### irascible /ih-RASS-ih-bull/
+- quickly aroused to anger
+
+#### pedagogy /PED-uh-gah-jee/
+- principles and methods of instructions
+
+#### pronunciation /pro-NUN-see-a-shun/
+- way in which someone says a word
+
+#### quinoa /KEEN-wah/
+- herb native to the Andean highlands
+
+#### vehement /VEE-eh-ment/
+- showing intense feelings
