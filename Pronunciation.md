@@ -117,3 +117,26 @@
 
 #### vehement /VEE-eh-ment/
 - showing intense feelings
+
+---
+
+#### dilate /DIE-late/
+- to make wider or larger
+
+#### handkerchief /HANG-ker-chiff/
+- cloth for wiping the eyes or nose
+
+#### loathe /LOWTH/
+- to greatly dislike or detest
+
+#### realtor /REEL-ter/
+- real estate agent
+
+#### segue /SEG-way/
+- to proceed without interruption
+
+#### syncopate /SING-coh-pate/
+- to shorten or displace sound
+
+#### triathlon /try-ATH-lahn/
+- contest usually involved swimming/ cycling, and running
